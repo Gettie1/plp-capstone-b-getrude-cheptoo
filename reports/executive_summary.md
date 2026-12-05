@@ -55,7 +55,7 @@ Implementing these recommendations could improve customer engagement, encourage 
 - The analysis covers a limited period from January to June 2026.
 - Some transaction dates occur before recorded customer signup dates, requiring additional validation.
 - The A/B test results require real-world validation before business implementation.
-- Gross Transaction Value represents the total value of transactions, not company revenue or profit.
+- Gross Transaction Value represents the total value of transactions, not company revenue or profit
 
 ### 6. Conclusion
 
