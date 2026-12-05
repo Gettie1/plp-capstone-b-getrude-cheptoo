@@ -1,0 +1,8 @@
+KPI,Definition,Formula
+Total Registered Users,Distinct number of registered user IDs.,COUNT(DISTINCT user_id)
+Active Transacting Users,Distinct customers with at least one transaction.,COUNT(DISTINCT transactions.user_id)
+Total Transactions,Number of unique completed transaction records in the dataset.,COUNT(DISTINCT txn_id)
+Gross Transaction Value,Sum of all recorded transaction amounts in KES.,SUM(amount)
+Average Transaction Value,Average amount per recorded transaction.,SUM(amount) / COUNT(txn_id)
+Average Transactions per Active User,Average number of transactions among transacting users.,Total transactions / Active transacting users
+Experiment Conversion Rate,Percentage of experiment participants recorded as converted.,Converted participants / All experiment participants * 100

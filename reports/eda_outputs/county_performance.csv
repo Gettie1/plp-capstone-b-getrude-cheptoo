@@ -1,0 +1,6 @@
+county,total_customers,transacting_customers,total_transactions,total_transaction_value,activity_rate_pct
+Eldoret,540,532,2176.0,2914540.0,98.52
+Kisumu,586,577,2321.0,3059055.0,98.46
+Mombasa,649,633,2616.0,3464271.0,97.53
+Nairobi,634,621,2549.0,3403364.0,97.95
+Nakuru,591,580,2338.0,3138079.0,98.14

@@ -1,0 +1,5 @@
+product,total_transactions,gross_transaction_value,average_transaction_value
+Send Money,4161,5639308.0,1355.28
+Airtime,3662,4708104.0,1285.66
+Bill Pay,2388,3224392.0,1350.25
+Merchant Pay,1789,2407505.0,1345.73

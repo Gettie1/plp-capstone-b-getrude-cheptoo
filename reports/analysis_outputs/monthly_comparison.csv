@@ -1,0 +1,7 @@
+transaction_month,monthly_value,previous_month_value,value_change,monthly_status
+2026-01,1733121.0,,,No previous month
+2026-02,2993105.0,1733121.0,1259984.0,Increase
+2026-03,3199125.0,2993105.0,206020.0,Increase
+2026-04,3262447.0,3199125.0,63322.0,Increase
+2026-05,3365002.0,3262447.0,102555.0,Increase
+2026-06,1426509.0,3365002.0,-1938493.0,Decrease

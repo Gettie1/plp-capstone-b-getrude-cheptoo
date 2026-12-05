@@ -1,0 +1,5 @@
+acquisition_channel,total_customers,transacting_customers,total_transactions,total_transaction_value,activity_rate_pct
+Agent,731,713,2919.0,3954250.0,97.54
+Referral,720,709,2881.0,3819674.0,98.47
+Search,814,797,3192.0,4279089.0,97.91
+Social,735,724,3008.0,3926296.0,98.5

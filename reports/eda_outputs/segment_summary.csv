@@ -1,0 +1,4 @@
+activity_segment,customers,average_transactions,average_transaction_value,total_transaction_value,customer_share_pct
+Frequent User,1106,6.074141048824593,8113.215189873417,8973216.0,37.58
+Occasional User,1640,3.100609756097561,4130.923780487805,6774715.0,55.73
+One-time User,197,1.0,1174.507614213198,231378.0,6.69
